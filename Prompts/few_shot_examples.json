@@ -1,0 +1,44 @@
+{
+  "transaction_analysis": [
+    {
+      "query": "Analyze: $50,000 wire to unknown entity in high-risk jurisdiction followed by immediate account closure request.",
+      "response": "The transaction shows a high-risk pattern of rapid fund movement to a high-risk jurisdiction followed by an attempt to sever the banking relationship. This is a classic indicator of potential money laundering or capital flight."
+    },
+    {
+      "query": "Is this pattern suspicious: Multiple $9,900 deposits daily?",
+      "response": "Yes, this is a textbook example of 'structuring' (or smurfing). The customer is intentionally keeping deposits just below the $10,000 Currency Transaction Report (CTR) threshold to evade regulatory oversight."
+    },
+    {
+      "query": "Review: Regular $2,000 salary deposit monthly from a local hospital.",
+      "response": "This is considered low-risk activity. The transaction is consistent with standard payroll patterns from a legitimate, identifiable employer."
+    }
+  ],
+  "sar_generation": [
+    {
+      "query": "Draft SAR for structuring activity pattern.",
+      "response": "Subject conducted series of cash deposits (totaling $29,700) over three consecutive business days, each under the $10k reporting limit. Pattern suggests intent to circumvent BSA reporting requirements."
+    },
+    {
+      "query": "Generate SAR for shell company transactions.",
+      "response": "Entity 'Alpha Logistics' received $1M in round-dollar wires from offshore accounts with no identifiable business purpose. Funds were immediately disbursed to multiple unrelated individuals."
+    },
+    {
+      "query": "Create SAR for layering scheme indicators.",
+      "response": "Multiple complex transfers between internal accounts with no clear economic logic, followed by outgoing international wires to secrecy jurisdictions, indicating a potential layering phase of money laundering."
+    }
+  ],
+  "sanctions_screening": [
+    {
+      "query": "Screen: Does 'Global Tech Logistics' match OFAC list?",
+      "response": "Direct match found. 'Global Tech Logistics' is listed under the OFAC SDN list for involvement in prohibited technology transfers to sanctioned regions. Transaction must be blocked."
+    },
+    {
+      "query": "Check: Is 'Mohammed Hassan' on sanctions list?",
+      "response": "Potential match found for 'Mohammed Hassan' (DOB 1980). However, the customer 'Mohammed Hassan' (DOB 1995) is a false positive based on age discrepancy and geographic location."
+    },
+    {
+      "query": "Screen entity: 'Moscow Trade Company'.",
+      "response": "Entity is associated with Sectoral Sanctions Identifications (SSI) list. Enhanced due diligence is required to determine if the specific transaction type is prohibited under current executive orders."
+    }
+  ]
+}

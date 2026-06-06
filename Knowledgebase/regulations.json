@@ -1,0 +1,14 @@
+{
+  "regulations": [
+    {
+      "id": "REG_001",
+      "name": "Bank Secrecy Act (BSA)",
+      "summary": "Requires U.S. financial institutions to assist government agencies in detecting and preventing money laundering."
+    },
+    {
+      "id": "REG_002",
+      "name": "USA PATRIOT Act",
+      "summary": "Strengthens measures to prevent, detect, and prosecute international money laundering and financing of terrorism."
+    }
+  ]
+}

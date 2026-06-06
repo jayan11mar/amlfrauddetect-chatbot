@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/config.toml
+
+# OS generated files
+.DS_Store
+
+
+#python
+.test_integration.py
+

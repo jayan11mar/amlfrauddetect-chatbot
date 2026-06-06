@@ -1,0 +1,12 @@
+{
+  "fraud_indicators": [
+    {
+      "name": "Rapid Movement of Funds",
+      "description": "Funds are deposited and immediately transferred out to multiple unrelated accounts, often in different jurisdictions, with no clear business purpose."
+    },
+    {
+      "name": "Account Takeover (ATO)",
+      "description": "Sudden change in contact information (email, phone) followed by large transfers to new beneficiaries or unusual spending patterns."
+    }
+  ]
+}

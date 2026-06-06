@@ -1,0 +1,18 @@
+{
+  "sanctions": [
+    {
+      "entity_id": "SANC_001",
+      "name": "Global Tech Logistics",
+      "country": "Bravos",
+      "reason": "Associated with prohibited technology transfers.",
+      "list": "OFAC SDN"
+    },
+    {
+      "entity_id": "SANC_002",
+      "name": "Ivanov Petrov",
+      "country": "Ruritania",
+      "reason": "Suspected of money laundering for organized crime groups.",
+      "list": "EU Sanctions"
+    }
+  ]
+}

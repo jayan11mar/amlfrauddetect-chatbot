@@ -1,0 +1,16 @@
+{
+  "aml_policies": [
+    {
+      "id": "POL_001",
+      "title": "Structuring and Smurfing Policy",
+      "content": "Structuring involves breaking down large cash deposits into smaller amounts (under $10,000) to avoid Currency Transaction Reports (CTR). Smurfing is a form of structuring using multiple individuals. Any pattern of consecutive deposits just below the reporting threshold must be flagged for SAR filing.",
+      "category": "transaction_analysis"
+    },
+    {
+      "id": "POL_002",
+      "title": "Know Your Customer (KYC) Requirements",
+      "content": "All new customers must provide valid government-issued identification and proof of address. Enhanced Due Diligence (EDD) is required for High-Risk Customers, including Politically Exposed Persons (PEPs).",
+      "category": "onboarding"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "transaction_analysis": "{ \"transaction_id\": \"string\", \"risk_score\": \"float (0-1)\", \"risk_category\": \"string (low/medium/high)\", \"reasoning\": \"string\", \"recommendation\": \"string\", \"thought\": \"string\" }",
+  "sar_generation": "{ \"sar_id\": \"string\", \"suspicious_activity\": \"string\", \"reporting_entity\": \"string\", \"description\": \"string\", \"thought\": \"string\" }",
+  "sanctions_screening": "{ \"entity_name\": \"string\", \"match_status\": \"string (match/no_match/review)\", \"confidence\": \"float (0-1)\", \"reasoning\": \"string\", \"thought\": \"string\" }"
+}
